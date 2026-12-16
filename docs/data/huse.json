@@ -3482,46 +3482,6 @@
     }
    ]
   },
-  "straussvej 79|9200": {
-   "kilde": "Boligsiden",
-   "type": "villa",
-   "id": "bs-16d96456-30e7-4c45-926b-a09e20a0f44f",
-   "adresse": "Straussvej 79",
-   "postnr": "9200",
-   "by": "Aalborg SV",
-   "pris": 3999000,
-   "kvm": 225,
-   "grund": 1050,
-   "vaerelser": 6,
-   "bad": 2,
-   "toiletter": 3,
-   "byggeaar": 1972,
-   "energi": "C",
-   "dage": 232,
-   "billede": "https://images.boligsiden.dk/images/case/16d96456-30e7-4c45-926b-a09e20a0f44f/600x400/4b32b239-4223-42d9-b080-c8ab7a49c310.webp?h=3c8f0dfd008e75ee41f99fb63157e96a919f322cc4509d88ebaa5f6fb90d7094",
-   "url": "https://www.boligsiden.dk/adresse/straussvej-79-9200-aalborg-sv",
-   "lat": 57.00594,
-   "lon": 9.818055,
-   "links": [
-    {
-     "kilde": "Boligsiden",
-     "url": "https://www.boligsiden.dk/adresse/straussvej-79-9200-aalborg-sv"
-    },
-    {
-     "kilde": "Boliga",
-     "url": "https://www.boliga.dk/bolig/2325755"
-    }
-   ],
-   "foerstSet": "2026-11-03",
-   "sidstSet": "2026-12-16",
-   "aktiv": true,
-   "prishistorik": [
-    {
-     "dato": "2026-11-03",
-     "pris": 3999000
-    }
-   ]
-  },
   "stjernevej 44|9200": {
    "kilde": "Boligsiden",
    "type": "villa",
@@ -5241,7 +5201,7 @@
    "adresse": "Rungsvej 9",
    "postnr": "9200",
    "by": "Aalborg SV",
-   "pris": 2845000,
+   "pris": 2695000,
    "kvm": 127,
    "grund": 763,
    "vaerelser": 5,
@@ -5271,6 +5231,10 @@
     {
      "dato": "2026-11-03",
      "pris": 2845000
+    },
+    {
+     "dato": "2026-12-16",
+     "pris": 2695000
     }
    ]
   },
@@ -5746,6 +5710,10 @@
     {
      "kilde": "Boligsiden",
      "url": "https://www.boligsiden.dk/adresse/ridevaenget-17-9230-svenstrup-j"
+    },
+    {
+     "kilde": "Boliga",
+     "url": "https://www.boliga.dk/bolig/2382498"
     }
    ],
    "foerstSet": "2026-11-07",
@@ -7978,7 +7946,7 @@
    "byggeaar": 1962,
    "energi": "C",
    "dage": 86,
-   "billede": "https://images.boligsiden.dk/images/case/bf7644fa-d025-4f5a-b373-839c39d433c7/600x400/c31e8b99-7760-4b4e-93cd-bd60242bbeeb.webp?h=93d2c0d39fb1e146a717df7a3b3357cf618b3652ed235e74ee3e2b0248dd3bd3",
+   "billede": "https://images.boligsiden.dk/images/case/bf7644fa-d025-4f5a-b373-839c39d433c7/600x400/c31e8b99-7760-4b4e-93cd-bd60242bbeeb.webp?h=7e4bf6430bfd0c7170d6c0d138365d0a543a89f042192b22df982efad4bc4e3c",
    "url": "https://www.boligsiden.dk/adresse/mozartsvej-22-9200-aalborg-sv",
    "lat": 57.007904,
    "lon": 9.813105,
@@ -8731,6 +8699,42 @@
     {
      "dato": "2026-11-03",
      "pris": 2895000
+    }
+   ]
+  },
+  "lyngsøvej 18|9240": {
+   "kilde": "Boligsiden",
+   "type": "villa",
+   "id": "bs-40563d7c-3f47-4a06-bad6-6f60c2b20e8f",
+   "adresse": "Lyngsøvej 18",
+   "postnr": "9240",
+   "by": "Nibe",
+   "pris": 1345000,
+   "kvm": 140,
+   "grund": 13941,
+   "vaerelser": 4,
+   "bad": 1,
+   "toiletter": 1,
+   "byggeaar": 1900,
+   "energi": "B",
+   "dage": 36,
+   "billede": "https://images.boligsiden.dk/images/case/40563d7c-3f47-4a06-bad6-6f60c2b20e8f/600x400/637f3d19-18cd-4248-85bf-40afec610fac.webp?h=2d407f3db602c37010c9785d1111db70142b11951cc52b92f32988b3fe1c05e4",
+   "url": "https://www.boligsiden.dk/adresse/lyngsoevej-18-9240-nibe",
+   "lat": 56.889496,
+   "lon": 9.6409235,
+   "links": [
+    {
+     "kilde": "Boligsiden",
+     "url": "https://www.boligsiden.dk/adresse/lyngsoevej-18-9240-nibe"
+    }
+   ],
+   "foerstSet": "2026-11-11",
+   "sidstSet": "2026-12-16",
+   "aktiv": true,
+   "prishistorik": [
+    {
+     "dato": "2026-11-11",
+     "pris": 1345000
     }
    ]
   },
@@ -14094,6 +14098,42 @@
     }
    ]
   },
+  "gråstenvej 39|9230": {
+   "kilde": "Boligsiden",
+   "type": "villa",
+   "id": "bs-3d87363c-a6fa-4156-bf24-4435e72ca4a4",
+   "adresse": "Gråstenvej 39",
+   "postnr": "9230",
+   "by": "Svenstrup J",
+   "pris": 1845000,
+   "kvm": 120,
+   "grund": 339,
+   "vaerelser": 4,
+   "bad": 1,
+   "toiletter": 1,
+   "byggeaar": 1978,
+   "energi": "C",
+   "dage": 0,
+   "billede": "https://images.boligsiden.dk/images/case/3d87363c-a6fa-4156-bf24-4435e72ca4a4/600x400/83c332c8-6e6e-4bee-b5a8-e6d92094cc4f.webp?h=60375abd92b7dfeb926f72f227ccb878165c5691633caafe21a9133f39912144",
+   "url": "https://www.boligsiden.dk/adresse/graastenvej-39-9230-svenstrup-j",
+   "lat": 56.972164,
+   "lon": 9.8375435,
+   "links": [
+    {
+     "kilde": "Boligsiden",
+     "url": "https://www.boligsiden.dk/adresse/graastenvej-39-9230-svenstrup-j"
+    }
+   ],
+   "foerstSet": "2026-11-03",
+   "sidstSet": "2026-12-16",
+   "aktiv": true,
+   "prishistorik": [
+    {
+     "dato": "2026-11-03",
+     "pris": 1845000
+    }
+   ]
+  },
   "grønhøj 8|9260": {
    "kilde": "Boligsiden",
    "type": "villa",
@@ -15890,6 +15930,42 @@
     }
    ]
   },
+  "dinesensvej 23|9000": {
+   "kilde": "Boligsiden",
+   "type": "villa",
+   "id": "bs-b8c4f25b-322a-4c97-bc6c-857ef9230850",
+   "adresse": "Dinesensvej 23",
+   "postnr": "9000",
+   "by": "Aalborg",
+   "pris": 4395000,
+   "kvm": 141,
+   "grund": 595,
+   "vaerelser": 5,
+   "bad": 2,
+   "toiletter": 2,
+   "byggeaar": 1981,
+   "energi": "C",
+   "dage": 0,
+   "billede": "https://images.boligsiden.dk/images/case/b8c4f25b-322a-4c97-bc6c-857ef9230850/600x400/597c2017-6cc5-45b1-9ea7-ea7c05728248.webp?h=d07cce1261193b8b6503b0eeb6f89a622168b748554341c00be55994192f4688",
+   "url": "https://www.boligsiden.dk/adresse/dinesensvej-23-9000-aalborg",
+   "lat": 57.02791,
+   "lon": 9.92056,
+   "links": [
+    {
+     "kilde": "Boligsiden",
+     "url": "https://www.boligsiden.dk/adresse/dinesensvej-23-9000-aalborg"
+    }
+   ],
+   "foerstSet": "2026-12-16",
+   "sidstSet": "2026-12-16",
+   "aktiv": true,
+   "prishistorik": [
+    {
+     "dato": "2026-12-16",
+     "pris": 4395000
+    }
+   ]
+  },
   "digtervejen 49|9200": {
    "kilde": "Boligsiden",
    "type": "villa",
@@ -17222,6 +17298,42 @@
     }
    ]
   },
+  "blommevænget 21|9000": {
+   "kilde": "Boligsiden",
+   "type": "villa",
+   "id": "bs-212ed4fb-7c56-4afe-b55b-5d572f404897",
+   "adresse": "Blommevænget 21",
+   "postnr": "9000",
+   "by": "Aalborg",
+   "pris": 3995000,
+   "kvm": 161,
+   "grund": 799,
+   "vaerelser": 5,
+   "bad": 1,
+   "toiletter": 2,
+   "byggeaar": 1971,
+   "energi": "C",
+   "dage": 0,
+   "billede": "https://images.boligsiden.dk/images/case/212ed4fb-7c56-4afe-b55b-5d572f404897/600x400/08251199-4c73-437f-b210-0a1ae197549c.webp?h=4f3488642517afca2c1d2ee78ee527a2adec9d2a001a7e474434db1b37a9167d",
+   "url": "https://www.boligsiden.dk/adresse/blommevaenget-21-9000-aalborg",
+   "lat": 57.032867,
+   "lon": 9.863309,
+   "links": [
+    {
+     "kilde": "Boligsiden",
+     "url": "https://www.boligsiden.dk/adresse/blommevaenget-21-9000-aalborg"
+    }
+   ],
+   "foerstSet": "2026-12-16",
+   "sidstSet": "2026-12-16",
+   "aktiv": true,
+   "prishistorik": [
+    {
+     "dato": "2026-12-16",
+     "pris": 3995000
+    }
+   ]
+  },
   "blommevænget 18|9000": {
    "kilde": "Boligsiden",
    "type": "villa",
@@ -18241,7 +18353,7 @@
    "toiletter": null,
    "byggeaar": 1950,
    "energi": "C",
-   "dage": 29,
+   "dage": 30,
    "billede": "https://i.boliga.org/dk/550x/2384/2384698.jpg",
    "url": "https://www.boliga.dk/bolig/2384698",
    "lat": 57.00537,
@@ -18263,6 +18375,42 @@
     {
      "dato": "2026-12-11",
      "pris": 2995000
+    }
+   ]
+  },
+  "straussvej 79|9200": {
+   "kilde": "Boliga",
+   "type": "villa",
+   "id": "bl-2325755",
+   "adresse": "Straussvej 79",
+   "postnr": "9200",
+   "by": "Aalborg SV",
+   "pris": 3999000,
+   "kvm": 225,
+   "grund": 1050,
+   "vaerelser": 6,
+   "bad": null,
+   "toiletter": null,
+   "byggeaar": 1972,
+   "energi": "C",
+   "dage": 232,
+   "billede": "https://i.boliga.org/dk/550x/2325/2325755.jpg",
+   "url": "https://www.boliga.dk/bolig/2325755",
+   "lat": 57.00594,
+   "lon": 9.81806,
+   "links": [
+    {
+     "kilde": "Boliga",
+     "url": "https://www.boliga.dk/bolig/2325755"
+    }
+   ],
+   "foerstSet": "2026-11-03",
+   "sidstSet": "2026-12-16",
+   "aktiv": true,
+   "prishistorik": [
+    {
+     "dato": "2026-11-03",
+     "pris": 3999000
     }
    ]
   },
@@ -18299,42 +18447,6 @@
     {
      "dato": "2026-12-07",
      "pris": 4350000
-    }
-   ]
-  },
-  "hans egedes vej 17|9210": {
-   "kilde": "Boliga",
-   "type": "villa",
-   "id": "bl-2370057",
-   "adresse": "Hans Egedes Vej 17, Gug",
-   "postnr": "9210",
-   "by": "Aalborg SØ",
-   "pris": 4995000,
-   "kvm": 171,
-   "grund": 958,
-   "vaerelser": 5,
-   "bad": null,
-   "toiletter": null,
-   "byggeaar": 2019,
-   "energi": "J",
-   "dage": 83,
-   "billede": "https://i.boliga.org/dk/550x/2370/2370057.jpg",
-   "url": "https://www.boliga.dk/bolig/2370057",
-   "lat": 57.02469,
-   "lon": 9.93489,
-   "links": [
-    {
-     "kilde": "Boliga",
-     "url": "https://www.boliga.dk/bolig/2370057"
-    }
-   ],
-   "foerstSet": "2026-11-03",
-   "sidstSet": "2026-12-16",
-   "aktiv": true,
-   "prishistorik": [
-    {
-     "dato": "2026-11-03",
-     "pris": 4995000
     }
    ]
   },
@@ -18389,7 +18501,7 @@
    "toiletter": null,
    "byggeaar": 1903,
    "energi": "B",
-   "dage": 444,
+   "dage": 445,
    "billede": "https://i.boliga.org/dk/550x/2269/2269045.jpg",
    "url": "https://www.boliga.dk/bolig/2269045",
    "lat": 56.96968,
@@ -18425,7 +18537,7 @@
    "toiletter": null,
    "byggeaar": 2026,
    "energi": "-",
-   "dage": 295,
+   "dage": 296,
    "billede": "https://i.boliga.org/dk/550x/2303/2303673.jpg",
    "url": "https://www.boliga.dk/bolig/2303673",
    "lat": 56.94597,
@@ -18482,42 +18594,6 @@
     }
    ]
   },
-  "kyødalevej 6|9240": {
-   "kilde": "Boliga",
-   "type": "villa",
-   "id": "bl-2346466",
-   "adresse": "Kyødalevej 6, Borup",
-   "postnr": "9240",
-   "by": "Nibe",
-   "pris": 2495000,
-   "kvm": 144,
-   "grund": 19053,
-   "vaerelser": 4,
-   "bad": null,
-   "toiletter": null,
-   "byggeaar": 1910,
-   "energi": "C",
-   "dage": 168,
-   "billede": "https://i.boliga.org/dk/550x/2346/2346466.jpg",
-   "url": "https://www.boliga.dk/bolig/2346466",
-   "lat": 56.92529,
-   "lon": 9.50837,
-   "links": [
-    {
-     "kilde": "Boliga",
-     "url": "https://www.boliga.dk/bolig/2346466"
-    }
-   ],
-   "foerstSet": "2026-11-03",
-   "sidstSet": "2026-12-16",
-   "aktiv": true,
-   "prishistorik": [
-    {
-     "dato": "2026-11-03",
-     "pris": 2495000
-    }
-   ]
-  },
   "søndergade 14b|9240": {
    "kilde": "Boliga",
    "type": "villa",
@@ -18533,7 +18609,7 @@
    "toiletter": null,
    "byggeaar": 1861,
    "energi": "B",
-   "dage": 89,
+   "dage": 90,
    "billede": null,
    "url": "https://www.boliga.dk/bolig/2367743",
    "lat": 56.98152,
@@ -18569,7 +18645,7 @@
    "toiletter": null,
    "byggeaar": 1948,
    "energi": "C",
-   "dage": 412,
+   "dage": 413,
    "billede": "https://i.boliga.org/dk/550x/2278/2278031.jpg",
    "url": "https://www.boliga.dk/bolig/2278031",
    "lat": 56.85399,
@@ -18589,6 +18665,80 @@
      "pris": 1495000
     }
    ]
+  },
+  "hans egedes vej 17|9210": {
+   "kilde": "Boliga",
+   "type": "villa",
+   "id": "bl-2370057",
+   "adresse": "Hans Egedes Vej 17, Gug",
+   "postnr": "9210",
+   "by": "Aalborg SØ",
+   "pris": 4995000,
+   "kvm": 171,
+   "grund": 958,
+   "vaerelser": 5,
+   "bad": null,
+   "toiletter": null,
+   "byggeaar": 2019,
+   "energi": "J",
+   "dage": 83,
+   "billede": "https://i.boliga.org/dk/550x/2370/2370057.jpg",
+   "url": "https://www.boliga.dk/bolig/2370057",
+   "lat": 57.02469,
+   "lon": 9.93489,
+   "links": [
+    {
+     "kilde": "Boliga",
+     "url": "https://www.boliga.dk/bolig/2370057"
+    }
+   ],
+   "foerstSet": "2026-11-03",
+   "sidstSet": "2026-12-16",
+   "aktiv": false,
+   "prishistorik": [
+    {
+     "dato": "2026-11-03",
+     "pris": 4995000
+    }
+   ],
+   "vaekSiden": "2026-12-16"
+  },
+  "kyødalevej 6|9240": {
+   "kilde": "Boliga",
+   "type": "villa",
+   "id": "bl-2346466",
+   "adresse": "Kyødalevej 6, Borup",
+   "postnr": "9240",
+   "by": "Nibe",
+   "pris": 2495000,
+   "kvm": 144,
+   "grund": 19053,
+   "vaerelser": 4,
+   "bad": null,
+   "toiletter": null,
+   "byggeaar": 1910,
+   "energi": "C",
+   "dage": 168,
+   "billede": "https://i.boliga.org/dk/550x/2346/2346466.jpg",
+   "url": "https://www.boliga.dk/bolig/2346466",
+   "lat": 56.92529,
+   "lon": 9.50837,
+   "links": [
+    {
+     "kilde": "Boliga",
+     "url": "https://www.boliga.dk/bolig/2346466"
+    }
+   ],
+   "foerstSet": "2026-11-03",
+   "sidstSet": "2026-12-16",
+   "aktiv": false,
+   "prishistorik": [
+    {
+     "dato": "2026-11-03",
+     "pris": 2495000
+    }
+   ],
+   "vaekSiden": "2026-12-16"
   },
   "vibevej 8|9000": {
    "kilde": "Boliga",
@@ -19120,43 +19270,6 @@
    ],
    "vaekSiden": "2026-12-08"
   },
-  "lyngsøvej 18|9240": {
-   "kilde": "Boliga",
-   "type": "villa",
-   "id": "bl-2383500",
-   "adresse": "Lyngsøvej 18, Lyngsø",
-   "postnr": "9240",
-   "by": "Nibe",
-   "pris": 1345000,
-   "kvm": 140,
-   "grund": 13941,
-   "vaerelser": 4,
-   "bad": null,
-   "toiletter": null,
-   "byggeaar": 1900,
-   "energi": "B",
-   "dage": 24,
-   "billede": "https://i.boliga.org/dk/550x/2383/2383500.jpg",
-   "url": "https://www.boliga.dk/bolig/2383500",
-   "lat": 56.8895,
-   "lon": 9.64092,
-   "links": [
-    {
-     "kilde": "Boliga",
-     "url": "https://www.boliga.dk/bolig/2383500"
-    }
-   ],
-   "foerstSet": "2026-11-11",
-   "sidstSet": "2026-12-05",
-   "aktiv": false,
-   "prishistorik": [
-    {
-     "dato": "2026-11-11",
-     "pris": 1345000
-    }
-   ],
-   "vaekSiden": "2026-12-06"
-  },
   "rensdyrvej 5|9200": {
    "kilde": "Boliga",
    "type": "villa",
@@ -19190,43 +19303,6 @@
     {
      "dato": "2026-11-03",
      "pris": 2495000
-    }
-   ],
-   "vaekSiden": "2026-12-05"
-  },
-  "gråstenvej 39|9230": {
-   "kilde": "Boliga",
-   "type": "villa",
-   "id": "bl-2350435",
-   "adresse": "Gråstenvej 39",
-   "postnr": "9230",
-   "by": "Svenstrup J",
-   "pris": 1845000,
-   "kvm": 120,
-   "grund": 339,
-   "vaerelser": 4,
-   "bad": null,
-   "toiletter": null,
-   "byggeaar": 1978,
-   "energi": "C",
-   "dage": 142,
-   "billede": "https://i.boliga.org/dk/550x/2350/2350435.jpg",
-   "url": "https://www.boliga.dk/bolig/2350435",
-   "lat": 56.97216,
-   "lon": 9.83754,
-   "links": [
-    {
-     "kilde": "Boliga",
-     "url": "https://www.boliga.dk/bolig/2350435"
-    }
-   ],
-   "foerstSet": "2026-11-03",
-   "sidstSet": "2026-12-04",
-   "aktiv": false,
-   "prishistorik": [
-    {
-     "dato": "2026-11-03",
-     "pris": 1845000
     }
    ],
    "vaekSiden": "2026-12-05"
